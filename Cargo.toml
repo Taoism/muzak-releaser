@@ -1,0 +1,25 @@
+[package]
+name = "muzak-releaser"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Scene-style MP3/FLAC/OGG/MPC release creator, a Rust rebuild of MorGoTH's MP3Releaser"
+license = "MIT"
+repository = "https://github.com/Taoism/muzak-releaser"
+
+[dependencies]
+anyhow = "1.0.105"
+chrono = "0.4.46"
+clap = { version = "4.6.10", features = ["derive"] }
+crc32fast = "1.5.6"
+deunicode = "1.6.2"
+dirs = "7.0.0"
+eframe = { version = "0.38.0", features = ["persistence"] }
+lofty = "0.26.0"
+rfd = "0.18.0"
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
+
+[profile.release]
+strip = true
+lto = "thin"
